@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const SITE = 'https://shalfabyte.github.io/Qibla-Muslim';
 const APP_V = '1';
-const DL = 'https://github.com/deebhub/Qibla-Muslim/releases/latest/download/com.deebhub.qiblamuslim';
+const DL = 'https://github.com/shalfabyte/Qibla-Muslim/releases/latest/download/com.shalfabyte.qiblamuslim';
 const ROOT = new URL('../../', import.meta.url).pathname;
 const DOCS = path.join(ROOT, 'docs');
 const DATA = new URL('./data/', import.meta.url).pathname;
@@ -87,7 +87,7 @@ const FOOTER = up => `<footer>
       <a href="${up}ramadan/">رمضان</a>
       <a href="${up}privacy.html">سياسة الخصوصية</a>
     </div>
-    <p class="copy">© 2026 Deeb Hub — قبلة المسلم. صُنع لخدمة المسلمين.</p>
+    <p class="copy">© 2026 ShalfaByte — قبلة المسلم. صُنع لخدمة المسلمين.</p>
   </div>
 </footer>`;
 

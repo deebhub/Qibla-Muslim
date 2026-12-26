@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const SITE = 'https://shalfabyte.github.io/Qibla-Muslim';
 const ASSET_V = '4';
-const DL_URL = 'https://github.com/deebhub/Qibla-Muslim/releases/latest/download/com.deebhub.qiblamuslim';
+const DL_URL = 'https://github.com/shalfabyte/Qibla-Muslim/releases/latest/download/com.shalfabyte.qiblamuslim';
 /* شريط تحميل التطبيق: سطر واحد وزر واحد، أعلى كل صفحة وفي آخرها */
 const ctaBar = () => `<a class="dlbar" href="${DL_URL}" rel="nofollow">
   <span class="t">مجاني · بدون إنترنت · بدون إعلانات · متكامل</span>
@@ -227,9 +227,9 @@ ${ctaEnd()}
       <a href="../../events/">المناسبات</a>
       <a href="../../privacy.html">سياسة الخصوصية</a>
       <a href="https://qiblamuslim.blogspot.com">موقع التطبيق</a>
-      <a href="https://github.com/deebhub/Qibla-Muslim">المستودع على جيت هاب</a>
+      <a href="https://github.com/shalfabyte/Qibla-Muslim">المستودع على جيت هاب</a>
     </div>
-    <p class="copy">© 2026 Deeb Hub — قبلة المسلم. صُنع لخدمة المسلمين.</p>
+    <p class="copy">© 2026 ShalfaByte — قبلة المسلم. صُنع لخدمة المسلمين.</p>
   </div>
 </footer>
 
@@ -310,9 +310,9 @@ ${ctaEnd()}
       <a href="../events/">المناسبات</a>
       <a href="../privacy.html">سياسة الخصوصية</a>
       <a href="https://qiblamuslim.blogspot.com">موقع التطبيق</a>
-      <a href="https://github.com/deebhub/Qibla-Muslim">المستودع على جيت هاب</a>
+      <a href="https://github.com/shalfabyte/Qibla-Muslim">المستودع على جيت هاب</a>
     </div>
-    <p class="copy">© 2026 Deeb Hub — قبلة المسلم. صُنع لخدمة المسلمين.</p>
+    <p class="copy">© 2026 ShalfaByte — قبلة المسلم. صُنع لخدمة المسلمين.</p>
   </div>
 </footer>
 </body>
@@ -474,7 +474,7 @@ ${ctaEnd()}
       <a href="${root}privacy.html">سياسة الخصوصية</a>
       <a href="https://qiblamuslim.blogspot.com">موقع التطبيق</a>
     </div>
-    <p class="copy">© 2026 Deeb Hub — قبلة المسلم. صُنع لخدمة المسلمين.</p>
+    <p class="copy">© 2026 ShalfaByte — قبلة المسلم. صُنع لخدمة المسلمين.</p>
   </div>
 </footer>
 </body>
