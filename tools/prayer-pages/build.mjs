@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SITE = 'https://deebhub.github.io/Qibla-Muslim';
+const SITE = 'https://shalfabyte.github.io/Qibla-Muslim';
 const ASSET_V = '4';
 const DL_URL = 'https://github.com/deebhub/Qibla-Muslim/releases/latest/download/com.deebhub.qiblamuslim';
 /* شريط تحميل التطبيق: سطر واحد وزر واحد، أعلى كل صفحة وفي آخرها */
@@ -491,7 +491,7 @@ const crumbsLd = items => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.n, item: it.u }))
 });
-const printFoot = c => `<p class="print-only print-foot">قبلة المسلم · deebhub.github.io/Qibla-Muslim · حساب فلكي من إحداثيات ${c.name} (${c.latText}° شمال، ${c.lngText}° شرق) · طريقة الهيئة المصرية العامة للمساحة · العصر على مذهب الشافعي</p>`;
+const printFoot = c => `<p class="print-only print-foot">قبلة المسلم · shalfabyte.github.io/Qibla-Muslim · حساب فلكي من إحداثيات ${c.name} (${c.latText}° شمال، ${c.lngText}° شرق) · طريقة الهيئة المصرية العامة للمساحة · العصر على مذهب الشافعي</p>`;
 const monthChips = (skip, pre = '') => WINDOW.filter(w => ymKey(w.y, w.m) !== skip).map(w => `<a href="${pre}${ymKey(w.y, w.m)}/">${monthNameAr(w.m)} ${ar(w.y)}</a>`).join('');
 const yearChips = (pre = '') => WIN_YEARS.map(y => `<a href="${pre}${y}/">${ar(y)}</a>`).join('');
 const printBtn = () => `<div class="tools-row print-hide"><button class="btn-sm" type="button" onclick="window.print()">🖨️ اطبع / احفظ PDF</button></div>`;

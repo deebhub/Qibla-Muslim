@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SITE = 'https://deebhub.github.io/Qibla-Muslim';
+const SITE = 'https://shalfabyte.github.io/Qibla-Muslim';
 const APP_V = '1';
 const DL = 'https://github.com/deebhub/Qibla-Muslim/releases/latest/download/com.deebhub.qiblamuslim';
 const ROOT = new URL('../../', import.meta.url).pathname;
